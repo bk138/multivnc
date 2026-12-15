@@ -1176,14 +1176,14 @@
             </object>
             <object class="sizeritem">
                 <option>0</option>
-                <border>0</border>
-                <flag>wxALIGN_RIGHT</flag>
+                <border>6</border>
+                <flag>wxALL|wxALIGN_RIGHT</flag>
                 <object class="wxBoxSizer" name="sizer_help_buttons" base="EditBoxSizer">
                     <orient>wxHORIZONTAL</orient>
                     <object class="sizeritem">
                         <option>0</option>
                         <border>3</border>
-                        <flag>wxLEFT|wxRIGHT|wxBOTTOM|wxEXPAND</flag>
+                        <flag>wxALL</flag>
                         <object class="wxButton" name="button_CLOSE" base="EditButton">
                             <label>Close</label>
                             <default>1</default>
