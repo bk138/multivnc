@@ -1,3 +1,10 @@
+# MultiVNC 0.11.0 - "Tunnel Vision" - 2026-03-15
+* Added support for SSH tunnelling of VNC connections.
+* Added support for servers with self-signed TLS certificates. This means that connections to Raspberry Pi and the like are now possible.
+* Added tear-free display rendering.
+* Updated clipboard handling to contemporary standards.
+* Fixed various small UI layout issues.
+
 # MultiVNC 0.10.3 - "Magic Scrolls and Fast Requests" - 2025-06-10
 * Fixed FastRequest for newer UltraVNC servers.
 * Fixed scrolling for some VNC servers like TigerVNC and others.
