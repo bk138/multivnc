@@ -1,3 +1,17 @@
+# MultiVNC 0.12.0 - "In Sync"
+* Added multi-sync input mode for sending input to several connections at once.
+* Added splitting and tiling of connection tabs to arrange them in a grid layout.
+* Added a tab context menu with disconnect and screenshot entries.
+* Added a help dialog.
+* Added keyboard grabbing on MacOS.
+* Added --version and --no-multicast-fallback command line options.
+* Added a warning when saving credentials to a bookmark but no secret store is available.
+* Removed the status bar.
+* Fixed MacOS key handling: on MacOS, Command is now sent as Super and Ctrl as Ctrl.
+* Fixed pasting UTF-16 clipboard content carrying a BOM prefix.
+* Fixed unescaping of query parameters in vnc:// connection URIs.
+* Fixed various Windows issues: drawing glitches on resize, first listening tab's height being cut off, menubar not hiding in fullscreen.
+
 # MultiVNC 0.11.0 - "Tunnel Vision" - 2026-03-15
 * Added support for SSH tunnelling of VNC connections.
 * Added support for servers with self-signed TLS certificates. This means that connections to Raspberry Pi and the like are now possible.
