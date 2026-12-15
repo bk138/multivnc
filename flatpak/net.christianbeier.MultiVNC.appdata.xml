@@ -59,6 +59,25 @@
 
   <releases>
 
+    <release version="0.12.0">
+      <description>
+	<ul>
+	  <li>Added multi-sync input mode for sending input to several connections at once.</li>
+          <li>Added splitting and tiling of connection tabs to arrange them in a grid layout.</li>
+          <li>Added a tab context menu with disconnect and screenshot entries.</li>
+          <li>Added a help dialog.</li>
+          <li>Added keyboard grabbing on MacOS.</li>
+          <li>Added --version and --no-multicast-fallback command line options.</li>
+          <li>Added a warning when saving credentials to a bookmark but no secret store is available.</li>
+          <li>Removed the status bar.</li>
+          <li>Fixed MacOS key handling: on MacOS, Command is now sent as Super and Ctrl as Ctrl.</li>
+          <li>Fixed pasting UTF-16 clipboard content carrying a BOM prefix.</li>
+          <li>Fixed unescaping of query parameters in vnc:// connection URIs.</li>
+          <li>Fixed various Windows issues: drawing glitches on resize, first listening tab's height being cut off, menubar not hiding in fullscreen.</li>
+	</ul>
+      </description>
+    </release>
+
     <release version="0.11.0" date="2026-03-15">
       <description>
 	<ul>
