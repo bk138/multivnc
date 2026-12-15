@@ -32,6 +32,7 @@ The roadmap for future developments regarding the project can be found
 ### Desktop-only Features
 
 * Several connections with one viewer using tabs.
+* Splitting and tiling of tabs to arrange several connections in a grid layout.
 * Listen mode (Reverse VNC). Via tabs it's possible to listen 
   for and serve multiple incoming connections.
 * Record and replay of user input macros.
