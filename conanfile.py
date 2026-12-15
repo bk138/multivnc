@@ -13,7 +13,7 @@ class MultiVNC(ConanFile):
             self.requires("zlib/1.3.1")
 
         if self.settings.os in ["Windows", "Macos"]:
-            self.requires("libjpeg-turbo/3.1.2")
+            self.requires("libjpeg-turbo/3.2.1")
             self.requires("openssl/3.5.4", options = {
                 "no_module": True
             })
