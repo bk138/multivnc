@@ -25,20 +25,91 @@
     exit 1
 }
 
+HOST_ARCH=$(uname -m)
+if [ "$HOST_ARCH" = "arm64" ] && ! arch -x86_64 /usr/bin/true 2>/dev/null; then
+    echo "Building the x86_64 slice on Apple Silicon requires Rosetta 2."
+    echo "Install it via: softwareupdate --install-rosetta --agree-to-license"
+    exit 1
+fi
+
 set -e
 
-echo
-echo "Install build deps"
-echo
-conan install .. --output-folder=build-dir --build=missing -s os.version=$MIN_MACOS_VERSION -s build_type=Release
+# start from a clean state for reproducible builds
+rm -rf build-dir
+mkdir -p build-dir
+cd build-dir
+
+#
+# build for both x86_64 and arm64
+#
+build_arch() {
+    ARCH=$1
+    BUILD_DIR=$ARCH
+    # Conan's arch setting for Apple Silicon is armv8, while CMake/lipo call it arm64
+    CONAN_ARCH=$ARCH
+    [ "$ARCH" = "arm64" ] && CONAN_ARCH=armv8
+    # on Apple Silicon, run the x86_64 slice under Rosetta so host tools are x86_64
+    ROSETTA=""
+    if [ "$HOST_ARCH" = "arm64" ] && [ "$ARCH" = "x86_64" ]; then
+        ROSETTA="arch -x86_64"
+    fi
+
+    echo
+    echo "Install build deps for $ARCH"
+    echo
+    $ROSETTA conan install ../.. --output-folder=$BUILD_DIR --build=missing -s os.version=$MIN_MACOS_VERSION -s arch=$CONAN_ARCH -s build_type=Release
+
+    echo
+    echo "Build release app bundle for $ARCH"
+    echo
+    cd $BUILD_DIR
+    MACOSX_DEPLOYMENT_TARGET=$MIN_MACOS_VERSION $ROSETTA cmake ../../.. -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_ARCHITECTURES=$ARCH -DCMAKE_TOOLCHAIN_FILE=conan_toolchain.cmake -DCMAKE_SYSTEM_IGNORE_PREFIX_PATH="/usr/local;/opt/homebrew"
+    make -j$(sysctl -n hw.ncpu)
+    $ROSETTA cmake --install . --prefix .
+    cd ..
+}
+
+build_arch x86_64
+build_arch arm64
 
 echo
-echo "Build release app bundle"
+echo "Merge both slices into a universal binary with lipo"
 echo
-cd build-dir
-MACOSX_DEPLOYMENT_TARGET=$MIN_MACOS_VERSION cmake ../.. -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=conan_toolchain.cmake
-make -j$(nproc)
-cmake --install . --prefix .
+# lipo-merge every Mach-O file of the arm64 bundle into the x86_64-based one,
+# recursing into .framework bundles, PlugIns etc.
+X86_APP=$PWD/x86_64/MultiVNC.app
+ARM_APP=$PWD/arm64/MultiVNC.app
+APP=MultiVNC.app
+DST_APP=$PWD/$APP
+cp -R "$X86_APP" "$APP"
+find "$X86_APP" -type f | while IFS= read -r F; do
+    REL=${F#"$X86_APP"/}
+    [ -f "$ARM_APP/$REL" ] || continue
+    lipo -archs "$F" >/dev/null 2>&1 || continue
+    lipo -create "$ARM_APP/$REL" "$F" -output "$DST_APP/$REL.lipo-tmp"
+    mv "$DST_APP/$REL.lipo-tmp" "$DST_APP/$REL"
+done
+
+echo
+echo "Verify all binaries are universal"
+echo
+FAT_FAIL=0
+while IFS= read -r F; do
+    lipo -archs "$F" >/dev/null 2>&1 || continue
+    ARCHS=$(lipo -archs "$F")
+    case "$ARCHS" in
+        *arm64*x86_64*|*x86_64*arm64*) ;;
+        *) echo "ERROR: $F is not a universal binary (archs: $ARCHS)"; FAT_FAIL=1 ;;
+    esac
+done <<EOF
+$(find "$DST_APP" -type f)
+EOF
+if [ "$FAT_FAIL" -ne 0 ]; then
+    echo "ERROR: not all Mach-O binaries in $APP are universal"
+    exit 1
+fi
+echo "OK: all Mach-O binaries in the app bundle contain both arm64 and x86_64"
+
 
 echo
 echo "Sign embedded libs"

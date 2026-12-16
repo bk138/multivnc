@@ -1,7 +1,5 @@
 # MacOS Release Build Instructions
 
-For the time being, we're building an Intel binary only. Universal builds to come later.
-
 - Install Conan: `brew install conan`
 - Setup Conan: `conan profile detect --force`
 - Building a release app bundle, [signing the app](https://developer.apple.com/documentation/xcode/creating-distribution-signed-code-for-the-mac),
