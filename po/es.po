@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MultiVNC\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-02-08 18:20+0100\n"
+"POT-Creation-Date: 2026-12-16 23:55+0100\n"
 "PO-Revision-Date: 2026-02-08 18:23+0100\n"
 "Last-Translator: Christian Beier <info@christianbeier.net>\n"
 "Language-Team: \n"
@@ -18,36 +18,36 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.6\n"
 
-#: ../src/gui/MyFrameMain.cpp:1229
+#: ../src/gui/MyFrameMain.cpp:1254
 #, c-format
 msgid "%s (%s via %s)"
 msgstr "%s (%s a través de %s)"
 
-#: ../src/gui/MyFrameMain.cpp:1231
+#: ../src/gui/MyFrameMain.cpp:1256
 #, c-format
 msgid "%s (peer %s on %s via %s)"
 msgstr "%s (peer %s en %s a través de %s)"
 
-#: ../src/gui/MyFrameMain.cpp:1225
+#: ../src/gui/MyFrameMain.cpp:1250
 #, c-format
 msgid "%s (peer %s on %s)"
 msgstr "%s (peer %s en %s)"
 
-#: ../src/gui/MyFrameMain.cpp:300 ../src/gui/MyFrameMain.cpp:373
+#: ../src/gui/MyFrameMain.cpp:302 ../src/gui/MyFrameMain.cpp:374
 #, c-format
 msgid "%s Error"
 msgstr "Error %s"
 
-#: ../src/gui/MyFrameMain.cpp:550
+#: ../src/gui/MyFrameMain.cpp:553
 #, c-format
 msgid "%s Information"
 msgstr "Información %s"
 
-#: ../src/gui/FrameMain.cpp:81
+#: ../src/gui/FrameMain.cpp:88
 msgid "&Add Bookmark"
 msgstr "&Añadir marcador"
 
-#: ../src/gui/FrameMain.cpp:83
+#: ../src/gui/FrameMain.cpp:90
 msgid "&Bookmarks"
 msgstr "&Marcadores"
 
@@ -55,11 +55,11 @@ msgstr "&Marcadores"
 msgid "&Connect...\tCtrl-T"
 msgstr "&Conectar...\tCtrl-T"
 
-#: ../src/gui/FrameMain.cpp:91
+#: ../src/gui/FrameMain.cpp:98
 msgid "&Contents"
 msgstr "&Contenido"
 
-#: ../src/gui/MyFrameMain.cpp:2552
+#: ../src/gui/MyFrameMain.cpp:2749
 msgid "&Delete Bookmark"
 msgstr "&Borrar marcador"
 
@@ -67,11 +67,11 @@ msgstr "&Borrar marcador"
 msgid "&Disconnect"
 msgstr "&Desconectar"
 
-#: ../src/gui/MyFrameMain.cpp:2550
+#: ../src/gui/MyFrameMain.cpp:2747
 msgid "&Edit Bookmark"
 msgstr "&Editar marcador"
 
-#: ../src/gui/FrameMain.cpp:97
+#: ../src/gui/FrameMain.cpp:104
 msgid "&Help"
 msgstr "&Ayuda"
 
@@ -79,29 +79,55 @@ msgstr "&Ayuda"
 msgid "&Listen"
 msgstr "Conexión &entrante"
 
-#: ../src/gui/FrameMain.cpp:52
+#: ../src/gui/FrameMain.cpp:54
 msgid "&Machine"
 msgstr "&Máquina"
 
-#: ../src/gui/FrameMain.cpp:85
+#: ../src/gui/FrameMain.cpp:92
 msgid "&Share a Window"
 msgstr "&Compartir una ventana"
 
-#: ../src/gui/FrameMain.cpp:79
+#: ../src/gui/FrameMain.cpp:86
 msgid "&View"
 msgstr "Ver"
 
-#: ../src/gui/MyFrameMain.cpp:1219
+#: ../src/gui/MyDialogHelp.cpp:41
+msgid ""
+"'Multi-Sync Input' replicates mouse and keyboard input to all open "
+"connections."
+msgstr ""
+"'Entrada Multi-Sync' replica la entrada de ratón y teclado en todas las "
+"conexiones abiertas."
+
+#: ../src/gui/MyDialogHelp.cpp:39
+msgid ""
+"'Record Input' records all mouse and keyboard input of the current "
+"connection. Stop recording to save the input to a file for later replay."
+msgstr ""
+"'Registro de entrada' graba toda la entrada de ratón y teclado de la "
+"conexión actual. Detenga la grabación para guardar la entrada en un archivo "
+"para reproducirla más tarde."
+
+#: ../src/gui/MyDialogHelp.cpp:40
+msgid ""
+"'Replay Input' replays a previously recorded macro. Hold Shift while "
+"clicking it to repeat the macro in a loop."
+msgstr ""
+"'Repetición de la entrada' reproduce una macro de entrada de teclado y ratón "
+"grabada. Si se mantiene presionado <Shift> mientras se hace clic en este "
+"botón, la macro se reproduce en un bucle."
+
+#: ../src/gui/MyFrameMain.cpp:1244
 msgid "(Reverse Connection)"
 msgstr "(Conexión entrante)"
 
-#: ../src/gui/MyFrameMain.cpp:2075
+#: ../src/gui/MyFrameMain.cpp:2321
 msgid "A bookmark with this name already exists!"
 msgstr "Ya existe un marcador con este nombre."
 
-#: ../src/gui/FrameMain.cpp:95
-msgid "About"
-msgstr "Acerca de"
+#: ../src/gui/MyFrameMain.cpp:1115
+msgid "About to listen on port"
+msgstr "Conexión entrante en el puerto"
 
 #: ../src/gui/DialogNewConnection.cpp:92
 msgid "Advanced"
@@ -111,52 +137,52 @@ msgstr "Avanzado"
 msgid "Arrange all open connections in a tiled layout"
 msgstr "Organizar todas las conexiones abiertas en un diseño en mosaico"
 
-#: ../src/gui/MyFrameMain.cpp:366
-msgid "Authentication canceled."
-msgstr "Autenticación cancelada."
-
 #: ../src/gui/DialogSettings.cpp:102
 msgid "Autosave statistics on close"
 msgstr "Autoguardar estadísticas al cerrar"
 
-#: ../src/gui/FrameMain.cpp:148
+#: ../src/gui/FrameMain.cpp:146
 msgid "Available VNC Servers"
 msgstr "Servidores descubiertos"
 
-#: ../src/gui/FrameMain.cpp:85
+#: ../src/gui/FrameMain.cpp:92
 msgid "Beam a window to the server."
 msgstr "Transmita una ventana al servidor."
 
-#: ../src/gui/MyFrameMain.cpp:2514
-#, c-format
-msgid "Bookmark %s"
-msgstr "Marcador %s"
-
-#: ../src/gui/FrameMain.cpp:58 ../src/gui/FrameMain.cpp:153
-#: ../src/gui/MyFrameMain.cpp:1433
+#: ../src/gui/FrameMain.cpp:60 ../src/gui/FrameMain.cpp:151
+#: ../src/gui/MyFrameMain.cpp:1510
 msgid "Bookmarks"
 msgstr "Marcadores"
 
-#: ../src/gui/MyFrameMain.cpp:2354
-msgid "Built with"
-msgstr "Construido con"
-
-#: ../src/gui/MyFrameMain.cpp:978 ../src/gui/MyFrameMain.cpp:1767
-#: ../src/gui/MyFrameMain.cpp:1848
+#: ../src/gui/MyFrameMain.cpp:1002 ../src/gui/MyFrameMain.cpp:1877
+#: ../src/gui/MyFrameMain.cpp:1956
 msgid "CSV files|*.csv"
 msgstr "Archivos CSV|*.csv"
 
-#: ../src/gui/MyFrameMain.cpp:866 ../src/gui/MyFrameMain.cpp:942
+#: ../src/gui/MyFrameMain.cpp:890 ../src/gui/MyFrameMain.cpp:966
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: ../src/gui/MyFrameMain.cpp:2062
+#: ../src/gui/MyFrameMain.cpp:2308
 msgid "Cannot bookmark a reverse connection!"
 msgstr "No se puede marcar una conexión inversa."
 
 #: ../src/gui/FrameMain.cpp:39
 msgid "Change preferences."
 msgstr "Cambiar preferencias."
+
+#: ../src/gui/MyDialogHelp.cpp:31
+msgid ""
+"Check 'SSH Tunnel' to tunnel the connection through an SSH server. In this "
+"case, set the VNC host and port as reachable from the SSH server, e.g. "
+"localhost with the default port when the VNC server runs on the same machine "
+"as the SSH server. Authentication is done with a password or a private key."
+msgstr ""
+"Marque 'Túnel SSH' para tunelizar la conexión a través de un servidor SSH. "
+"En este caso, configure el host y el puerto VNC tal como son alcanzables "
+"desde el servidor SSH, p. ej. localhost con el puerto predeterminado cuando "
+"el servidor VNC se ejecuta en la misma máquina que el servidor SSH. La "
+"autenticación se realiza con una contraseña o una clave privada."
 
 #: ../src/gui/DialogSettings.cpp:69
 msgid "CoRRE"
@@ -170,76 +196,62 @@ msgstr "Contraer todas las conexiones en una única barra de pestañas"
 msgid "Compression level for 'Tight' and 'Zlib' encodings:"
 msgstr "Nivel de compresión para las codificaciones 'Tight' y 'Zlib':"
 
-#: ../src/gui/FrameMain.cpp:112
+#: ../src/gui/FrameMain.cpp:108
 msgid "Connect"
 msgstr "Conectar"
 
-#: ../src/gui/MyFrameMain.cpp:865 ../src/gui/MyFrameMain.cpp:941
+#: ../src/gui/MyFrameMain.cpp:889 ../src/gui/MyFrameMain.cpp:965
 msgid "Connect and update fingerprint"
 msgstr "Conectar y actualizar la huella digital"
 
-#: ../src/gui/FrameMain.cpp:31 ../src/gui/FrameMain.cpp:112
-#: ../src/gui/MyFrameMain.cpp:1562
+#: ../src/gui/FrameMain.cpp:31 ../src/gui/FrameMain.cpp:108
+#: ../src/gui/MyFrameMain.cpp:1686
 msgid "Connect to a specific host."
 msgstr "Conectarse a un host específico."
 
-#: ../src/gui/MyFrameMain.cpp:866 ../src/gui/MyFrameMain.cpp:942
+#: ../src/gui/MyFrameMain.cpp:890 ../src/gui/MyFrameMain.cpp:966
 msgid "Connect without updating fingerprint"
 msgstr "Conectarse sin actualizar la huella digital"
 
-#: ../src/gui/MyFrameMain.cpp:347
+#: ../src/gui/MyFrameMain.cpp:349
 #, c-format
 msgid "Connected to %s"
 msgstr "Conectado a %s"
 
-#: ../src/gui/MyFrameMain.cpp:353
+#: ../src/gui/MyFrameMain.cpp:355
 #, c-format
 msgid "Connected to %s via %s"
 msgstr "Conectado a %s a través de %s"
 
-#: ../src/gui/MyFrameMain.cpp:355
+#: ../src/gui/MyFrameMain.cpp:357
 #, c-format
 msgid "Connected to %s via %s, waiting for peer %s"
 msgstr "Conectado a %s a través de %s, esperando al peer %s"
 
-#: ../src/gui/MyFrameMain.cpp:349
+#: ../src/gui/MyFrameMain.cpp:351
 #, c-format
 msgid "Connected to %s, waiting for peer %s"
 msgstr "Conectado a %s, esperando a peer %s"
 
-#: ../src/gui/MyFrameMain.cpp:1163 ../src/gui/MyFrameMain.cpp:1164
+#: ../src/gui/MyDialogHelp.cpp:30
+msgid "Connecting"
+msgstr "Conectar"
+
+#: ../src/gui/MyFrameMain.cpp:1188
 #, c-format
 msgid "Connecting to %s..."
 msgstr "Conectando con %s..."
 
-#: ../src/VNCConn.cpp:1305
+#: ../src/VNCConn.cpp:1333
 msgid "Connection already initialised. Please disconnect first."
 msgstr "La conexión ya se ha iniciado. Por favor, desconéctese primero."
 
-#: ../src/gui/MyFrameMain.cpp:368
-msgid "Connection failed."
-msgstr "Conexión fallida."
-
-#: ../src/gui/MyFrameMain.cpp:1362
-msgid "Connection terminated."
-msgstr "Conexión terminada."
-
-#: ../src/gui/MyFrameMain.cpp:438
-#, c-format
-msgid "Connection to %s is now multicast."
-msgstr "La conexión a %s es ahora multidifusión."
-
-#: ../src/gui/MyFrameMain.cpp:449
-#, c-format
-msgid "Connection to %s is now unicast."
-msgstr "La conexión a %s es ahora unidifusión."
-
-#: ../src/gui/MyFrameMain.cpp:447
+#: ../src/gui/MyFrameMain.cpp:452
 #, c-format
 msgid "Connection to %s switched to unicast."
 msgstr "Conexión a %s cambiada a unidifusión."
 
-#: ../src/gui/MyFrameMain.cpp:544
+#: ../src/gui/MyFrameMain.cpp:547
 #, c-format
 msgid "Connection to %s:%s terminated."
 msgstr "Conexión a %s:%s terminada."
@@ -247,6 +259,14 @@ msgstr "Conexión a %s:%s terminada."
 #: ../src/gui/DialogSettings.cpp:27
 msgid "Connections"
 msgstr "Conexiones"
+
+#: ../src/gui/MyDialogHelp.cpp:28
+msgid ""
+"Connections can be added to the bookmarks list via the 'Bookmarks' menu and "
+"opened again later from there."
+msgstr ""
+"Las conexiones se pueden añadir a la lista de marcadores mediante el menú "
+"'Marcadores' y volver a abrirse desde allí más tarde."
 
 #: ../src/gui/DialogSettings.cpp:36
 msgid ""
@@ -267,84 +287,94 @@ msgstr ""
 msgid "CopyRect"
 msgstr "CopyRect"
 
-#: ../src/gui/MyFrameMain.cpp:1301
+#: ../src/gui/MyFrameMain.cpp:1337
 msgid "Could not autosave statistics!"
 msgstr "No se han podido autoguardar las estadísticas."
 
-#: ../src/VNCConn.cpp:1268
+#: ../src/VNCConn.cpp:1295
 msgid "Could not create VNC listener thread!"
 msgstr "No se ha podido crear un hilo de escucha VNC."
 
-#: ../src/VNCConn.cpp:1356
+#: ../src/VNCConn.cpp:1385
 msgid "Could not create VNC thread!"
 msgstr "No se ha podido crear el hilo VNC."
 
-#: ../src/MultiVNCApp.cpp:130
+#: ../src/MultiVNCApp.cpp:159
 msgid "Could not open config file!"
 msgstr "No se ha podido abrir el archivo de configuración."
 
-#: ../src/gui/MyFrameMain.cpp:1860
+#: ../src/gui/MyFrameMain.cpp:1968
 msgid "Could not open file!"
 msgstr "No se ha podido abrir el archivo."
 
-#: ../src/gui/MyFrameMain.cpp:705 ../src/gui/MyFrameMain.cpp:706
+#: ../src/gui/MyFrameMain.cpp:709
 msgid "Could not run window share helper."
 msgstr "No se ha podido ejecutar el ayudante para compartir ventanas."
 
-#: ../src/MultiVNCApp.cpp:180
+#: ../src/MultiVNCApp.cpp:220
 msgid "Could not save config file!"
 msgstr "No se ha podido guardar el archivo de configuración."
 
-#: ../src/gui/MyFrameMain.cpp:990 ../src/gui/MyFrameMain.cpp:1778
+#: ../src/gui/MyFrameMain.cpp:1014 ../src/gui/MyFrameMain.cpp:1888
 msgid "Could not save file!"
 msgstr "No se ha podido guardar el archivo."
 
-#: ../src/gui/MyFrameMain.cpp:2653
+#: ../src/gui/MyFrameMain.cpp:2932
 msgid "Could not share window, external program execution failed."
 msgstr ""
 "No se pudo compartir la ventana, falló la ejecución del programa externo."
 
-#: ../src/VNCConn.cpp:1276
+#: ../src/VNCConn.cpp:1303
 msgid "Could not start VNC listener thread!"
 msgstr "No se ha podido iniciar el hilo de escucha VNC."
 
-#: ../src/VNCConn.cpp:1363
+#: ../src/VNCConn.cpp:1392
 msgid "Could not start VNC thread!"
 msgstr "No se ha podido iniciar el hilo VNC"
 
-#: ../src/gui/MyFrameMain.cpp:812 ../src/gui/MyFrameMain.cpp:817
+#: ../src/gui/MyFrameMain.cpp:836 ../src/gui/MyFrameMain.cpp:841
 msgid "Credentials required..."
 msgstr "Credenciales requeridas..."
 
-#: ../src/gui/MyFrameMain.cpp:1624
+#: ../src/gui/MyFrameMain.cpp:1753
 msgid "Detailed VNC Log"
 msgstr "Registro VNC detallado"
 
-#: ../src/gui/FrameMain.cpp:71
+#: ../src/gui/FrameMain.cpp:73
 msgid "Disabled"
 msgstr "Desactivada"
 
-#: ../src/gui/FrameMain.cpp:117
+#: ../src/gui/FrameMain.cpp:113 ../src/gui/MyFrameMain.cpp:2845
 msgid "Disconnect"
 msgstr "Desconecte"
 
-#: ../src/gui/FrameMain.cpp:56
+#: ../src/gui/FrameMain.cpp:58
 msgid "Discovered Servers"
 msgstr "Servidores descubiertos"
 
-#: ../src/gui/FrameMain.cpp:65
+#: ../src/gui/MyDialogHelp.cpp:27
+msgid ""
+"Each open connection is shown as a tab. A blue icon on the tab label means "
+"you are running in unicast mode, a green icon means you are running in "
+"multicast mode."
+msgstr ""
+"Cada conexión abierta se muestra como una pestaña. Un icono azul en la "
+"etiqueta de la pestaña significa que está ejecutando en modo unicast; un "
+"icono verde significa modo multicast."
+
+#: ../src/gui/FrameMain.cpp:67
 msgid "East"
 msgstr "Este"
 
-#: ../src/gui/FrameMain.cpp:73
+#: ../src/gui/FrameMain.cpp:75
 msgid "Edge Connector"
 msgstr "Conector de borde"
 
-#: ../src/gui/MyFrameMain.cpp:2112
+#: ../src/gui/MyFrameMain.cpp:2358
 msgid "Edit bookmark"
 msgstr "Editar marcador"
 
-#: ../src/gui/ViewerWindow.cpp:436
+#: ../src/gui/ViewerWindow.cpp:442
 msgid "Eff. KB/s:"
 msgstr "Eff. KB/s:"
 
@@ -368,31 +398,29 @@ msgstr "Codificaciones activadas"
 msgid "Encodings"
 msgstr "Codificaciones"
 
-#: ../src/gui/MyFrameMain.cpp:2066
+#: ../src/gui/MyFrameMain.cpp:2312
 msgid "Enter bookmark name:"
 msgstr "Introduzca el nombre del marcador:"
 
-#: ../src/gui/MyFrameMain.cpp:2621
+#: ../src/gui/MyFrameMain.cpp:2901
 msgid "Enter name of window to share:"
 msgstr "Introduzca el nombre de la ventana que desea compartir:"
 
-#: ../src/gui/MyFrameMain.cpp:798
+#: ../src/gui/MyFrameMain.cpp:822
 msgid "Enter password:"
 msgstr "Introduce la contraseña:"
 
-#: ../src/gui/MyFrameMain.cpp:1482 ../src/gui/MyFrameMain.cpp:2197
-#: ../src/gui/MyFrameMain.cpp:2243
+#: ../src/gui/MyFrameMain.cpp:1559
 #, c-format
 msgid "Error reading hostname of bookmark '%s'!"
 msgstr "¡Error al leer el nombre de host del marcador '%s'!"
 
-#: ../src/gui/MyFrameMain.cpp:1488 ../src/gui/MyFrameMain.cpp:2202
-#: ../src/gui/MyFrameMain.cpp:2248
+#: ../src/gui/MyFrameMain.cpp:1565
 #, c-format
 msgid "Error reading port of bookmark '%s'!"
 msgstr "¡Error al leer el puerto del marcador '%s'!"
 
-#: ../src/gui/FrameMain.cpp:50
+#: ../src/gui/FrameMain.cpp:52
 msgid "Exit MultiVNC."
 msgstr "Salga de MultiVNC."
 
@@ -401,27 +429,27 @@ msgstr "Salga de MultiVNC."
 msgid "Failed to open file %s."
 msgstr "No se pudo abrir el archivo %s."
 
-#: ../src/gui/MyFrameMain.cpp:2166 ../src/gui/MyFrameMain.cpp:2172
-#: ../src/gui/MyFrameMain.cpp:2178
+#: ../src/gui/MyFrameMain.cpp:2414 ../src/gui/MyFrameMain.cpp:2420
+#: ../src/gui/MyFrameMain.cpp:2426
 msgid "Failed to save credentials to the system secret store."
 msgstr "Error al guardar las credenciales en el almacén secreto del sistema."
 
-#: ../src/VNCConn.cpp:277
+#: ../src/VNCConn.cpp:287
 #, c-format
 msgid "Failure connecting to SSH server at %s:%s!"
 msgstr "¡Fallo al conectar con el servidor en %s:%s!"
 
-#: ../src/VNCConn.cpp:297 ../src/VNCConn.cpp:311
+#: ../src/VNCConn.cpp:307 ../src/VNCConn.cpp:321
 #, c-format
 msgid "Failure connecting to server at %s:%d!"
 msgstr "¡Fallo al conectar con el servidor en %s:%d!"
 
-#: ../src/VNCConn.cpp:365
+#: ../src/VNCConn.cpp:375
 #, c-format
 msgid "Failure listening on port %d!"
 msgstr "Conexión entrante en el puerto %d"
 
-#: ../src/VNCConn.cpp:208
+#: ../src/VNCConn.cpp:211
 msgid "Failure setting up framebuffer: wrong BPP!"
 msgstr "Fallo al configurar el framebuffer: ¡BPP incorrecto!"
 
@@ -434,7 +462,7 @@ msgstr "FastRequest"
 msgid "File %s is empty."
 msgstr "El archivo %s está vacío."
 
-#: ../src/gui/MyFrameMain.cpp:1790
+#: ../src/gui/MyFrameMain.cpp:1900
 msgid ""
 "From now on, all your mouse and keyboard input will be recorded. Click the "
 "stop button to finish recording and save your input."
@@ -443,19 +471,23 @@ msgstr ""
 "clic en el botón de parada para finalizar la grabación y guardar sus "
 "entradas."
 
-#: ../src/gui/FrameMain.cpp:131
+#: ../src/gui/FrameMain.cpp:129
 msgid "Fullscreen"
 msgstr "Pantalla completa"
 
-#: ../src/gui/FrameMain.cpp:75
+#: ../src/gui/FrameMain.cpp:82
 msgid "Fullscreen\tF11"
 msgstr "Pantalla completa\tF11"
 
-#: ../src/MultiVNCApp.cpp:196
+#: ../src/MultiVNCApp.cpp:236
 msgid "GAAH! Got an unhandled exception! This should not happen."
 msgstr "¡Tengo una excepción no manejada! Esto no debería ocurrir."
 
-#: ../src/gui/FrameMain.cpp:119
+#: ../src/gui/MyDialogHelp.cpp:26
+msgid "Getting Started"
+msgstr "Primeros pasos"
+
+#: ../src/gui/FrameMain.cpp:115
 msgid "Grab Keyboard"
 msgstr "Agarrar teclado"
 
@@ -463,21 +495,15 @@ msgstr "Agarrar teclado"
 msgid "Hextile"
 msgstr "Hextile"
 
-#: ../src/gui/MyFrameMain.cpp:2396
+#: ../src/gui/MyDialogHelp.cpp:26
 msgid ""
 "If there are VNC servers advertising themselves via ZeroConf, you can select "
-"a host in the'Available VNC Servers' list. Otherwise, use the 'Connect' "
-"button or menu item.\n"
-"\n"
-"When connected, a blue or green icon on the tab label shows if you are "
-"running in unicast or multicast mode."
+"a host in the 'Available VNC Servers' list. Otherwise, use the 'Connect' "
+"button or menu item."
 msgstr ""
 "Si hay servidores VNC que se anuncian a través de ZeroConf, puede "
 "seleccionar un host en la lista 'Servidores VNC disponibles'. De lo "
-"contrario, utilice el botón \"Conectar\" o el elemento de menú.\n"
-"\n"
-"Cuando está conectado, un icono azul o verde en la etiqueta de la pestaña "
-"muestra si se está ejecutando en modo unidifusión o multidifusión."
+"contrario, utilice el botón \"Conectar\" o el elemento de menú."
 
 #: ../src/gui/DialogNewConnection.cpp:29 ../src/gui/DialogNewConnection.cpp:46
 msgid ""
@@ -489,11 +515,17 @@ msgstr ""
 "conectará. Por ejemplo, configúrelo como localhost cuando el servidor VNC "
 "esté en el mismo host que el servidor SSH."
 
-#: ../src/gui/MyFrameMain.cpp:584
-msgid "Incoming Connection."
-msgstr "Conexión entrante."
+#: ../src/gui/MyDialogHelp.cpp:30
+msgid ""
+"In the 'Connect' dialog, enter the host name or IP address of the VNC server "
+"and, optionally, its port. If no port is given, the default port 5900 is "
+"used."
+msgstr ""
+"En el diálogo 'Conectar', introduzca el nombre de host o la dirección IP del "
+"servidor VNC y, opcionalmente, su puerto. Si no se indica ningún puerto, se "
+"utiliza el puerto predeterminado 5900."
 
-#: ../src/gui/FrameMain.cpp:119
+#: ../src/gui/FrameMain.cpp:115
 msgid ""
 "Intercept all keyboard input. Allows you to use special keys that would "
 "otherwise be interpreted by the local computer."
@@ -501,27 +533,35 @@ msgstr ""
 "Intercepta todas las entradas de teclado. Permite utilizar teclas especiales "
 "que, de otro modo, serían interpretadas por el ordenador local."
 
-#: ../src/gui/ViewerWindow.cpp:440
+#: ../src/gui/ViewerWindow.cpp:446
 msgid "Latency ms:"
 msgstr "Latencia ms:"
 
-#: ../src/gui/FrameMain.cpp:114
+#: ../src/gui/FrameMain.cpp:110
 msgid "Listen"
 msgstr "Conexión entrante"
 
-#: ../src/gui/FrameMain.cpp:33 ../src/gui/FrameMain.cpp:114
+#: ../src/gui/MyDialogHelp.cpp:35
+msgid "Listen Mode"
+msgstr "Modo de escucha"
+
+#: ../src/gui/FrameMain.cpp:33 ../src/gui/FrameMain.cpp:110
 msgid "Listen for an incoming connection."
 msgstr "Espere una conexión entrante."
 
-#: ../src/gui/MyFrameMain.cpp:295
-msgid "Listening failed."
-msgstr "Conexión entrante fallida."
+#: ../src/gui/MyDialogHelp.cpp:35
+msgid ""
+"Listen mode, also known as Reverse VNC, lets a VNC server connect to you "
+"instead of you connecting to the server."
+msgstr ""
+"El modo de escucha, también conocido como Reverse VNC, permite que un "
+"servidor VNC se conecte a usted en lugar de que usted se conecte al servidor."
 
-#: ../src/gui/MyFrameMain.cpp:291 ../src/gui/MyFrameMain.cpp:1094
+#: ../src/gui/MyFrameMain.cpp:294
 msgid "Listening on port"
 msgstr "Conexión entrante en el puerto"
 
-#: ../src/gui/MyFrameMain.cpp:1844
+#: ../src/gui/MyFrameMain.cpp:1952
 msgid "Load recorded input..."
 msgstr "Carga la entrada grabada..."
 
@@ -529,11 +569,7 @@ msgstr "Carga la entrada grabada..."
 msgid "Logging"
 msgstr "Registro"
 
-#: ../src/gui/MyFrameMain.cpp:2436
-msgid "Looking up host address..."
-msgstr "Buscando la dirección del host..."
-
-#: ../src/gui/ViewerWindow.cpp:442
+#: ../src/gui/ViewerWindow.cpp:448
 msgid "Loss Ratio:"
 msgstr "Ratio de pérdidas:"
 
@@ -541,31 +577,31 @@ msgstr "Ratio de pérdidas:"
 msgid "Lossy Encodings Settings"
 msgstr "Ajustes de codificación con pérdidas"
 
-#: ../src/gui/MyFrameMain.cpp
-msgid "Multi-Sync Input\tCtrl-M"
+#: ../src/gui/MyDialogHelp.cpp:39
+msgid "Macros and Multi-Sync"
+msgstr "Macros y Multi-Sync"
+
+#: ../src/gui/FrameMain.cpp:120
+msgid "Multi-Sync Input"
 msgstr "Entrada Multi-Sync\tCtrl-M"
 
-#: ../src/gui/MyFrameMain.cpp
-msgid "Multi-Sync Input disabled."
-msgstr "Entrada Multi-Sync desactivada."
-
-#: ../src/gui/MyFrameMain.cpp
-msgid "Multi-Sync Input enabled: input is replicated to all connections."
-msgstr "Entrada Multi-Sync activada: la entrada se replica en todas las conexiones."
-
-#: ../src/gui/MyFrameMain.cpp
-msgid "Replicate mouse and keyboard input to all connections."
-msgstr "Replicar la entrada de ratón y teclado en todas las conexiones."
+#: ../src/gui/FrameMain.cpp:45
+msgid "Multi-Sync Input\tCtrl-M"
+msgstr "Entrada Multi-Sync\tCtrl-M"
 
 #: ../src/gui/FrameMain.cpp:24
 msgid "MultiVNC"
 msgstr "MultiVNC"
 
-#: ../src/MultiVNCApp.cpp:205
+#: ../src/gui/DialogHelp.cpp:23 ../src/gui/MyDialogHelp.cpp:4
+msgid "MultiVNC Help"
+msgstr "Ayuda de MultiVNC"
+
+#: ../src/MultiVNCApp.cpp:245
 msgid "MultiVNC crashed"
 msgstr "MultiVNC se bloquea"
 
-#: ../src/gui/MyFrameMain.cpp:2352
+#: ../src/gui/MyFrameMain.cpp:2572
 msgid "MultiVNC is a cross-platform SSH-enabled VNC client."
 msgstr "MultiVNC es un cliente VNC multiplataforma compatible con SSH."
 
@@ -573,27 +609,35 @@ msgstr "MultiVNC es un cliente VNC multiplataforma compatible con SSH."
 msgid "MulticastVNC"
 msgstr "MulticastVNC"
 
-#: ../src/gui/MyFrameMain.cpp:2111
+#: ../src/gui/MyFrameMain.cpp:2357
 msgid "New bookmark name:"
 msgstr "Nuevo nombre de marcador:"
 
-#: ../src/gui/MyFrameMain.cpp:2107 ../src/gui/MyFrameMain.cpp:2142
+#: ../src/gui/MyFrameMain.cpp:2353 ../src/gui/MyFrameMain.cpp:2388
 msgid "No bookmark selected!"
 msgstr "No se ha seleccionado ningún marcador."
 
-#: ../src/gui/MyFrameMain.cpp:2150
+#: ../src/gui/MyFrameMain.cpp:2396
 msgid "No bookmark with this name!"
 msgstr "¡Ningún marcador con este nombre!"
+
+#: ../src/gui/MyFrameMain.cpp:2437
+msgid ""
+"No system secret store available. Credentials will not be saved with this "
+"bookmark."
+msgstr ""
+"No hay almacén de secretos del sistema disponible. Las credenciales no se "
+"guardarán con este marcador."
 
 #: ../src/gui/DialogNewConnection.cpp:75
 msgid "None selected"
 msgstr "Ninguna seleccionada"
 
-#: ../src/gui/FrameMain.cpp:63
+#: ../src/gui/FrameMain.cpp:65
 msgid "North"
 msgstr "Norte"
 
-#: ../src/gui/MyFrameMain.cpp:962 ../src/gui/MyFrameMain.cpp:1752
+#: ../src/gui/MyFrameMain.cpp:986 ../src/gui/MyFrameMain.cpp:1862
 msgid "Nothing to save!"
 msgstr "¡No hay nada que salvar!"
 
@@ -601,7 +645,7 @@ msgstr "¡No hay nada que salvar!"
 msgid "Open Private Key"
 msgstr "Abrir clave privada"
 
-#: ../src/MultiVNCApp.cpp:205
+#: ../src/MultiVNCApp.cpp:245
 msgid ""
 "Ouch! MultiVNC crashed. This should not happen. Do you want to generate a "
 "bug report?"
@@ -609,7 +653,7 @@ msgstr ""
 "¡Ay! MultiVNC se estrelló. Esto no debería ocurrir. ¿Quiere generar un "
 "informe de error?"
 
-#: ../src/gui/MyFrameMain.cpp:1689
+#: ../src/gui/MyFrameMain.cpp:1438
 msgid "PNG files|*.png"
 msgstr "Archivos PNG|*.png"
 
@@ -617,16 +661,16 @@ msgstr "Archivos PNG|*.png"
 msgid "Password"
 msgstr "Contraseña"
 
-#: ../src/gui/MyFrameMain.cpp:798
+#: ../src/gui/MyFrameMain.cpp:822
 msgid "Password required!"
 msgstr "¡Contraseña obligatoria!"
 
-#: ../src/gui/MyFrameMain.cpp:811
+#: ../src/gui/MyFrameMain.cpp:835
 #, c-format
 msgid "Please enter password for user '%s'"
 msgstr "Introduzca la contraseña del usuario '%s'"
 
-#: ../src/gui/FrameMain.cpp:39 ../src/gui/MyFrameMain.cpp:1637
+#: ../src/gui/MyFrameMain.cpp:1766
 msgid "Preferences"
 msgstr "Preferencias"
 
@@ -646,15 +690,11 @@ msgstr "Nivel de calidad para la codificación 'Tight' y 'ZYWRLE':"
 msgid "Quality of Service"
 msgstr "Calidad del servicio"
 
-#: ../src/gui/FrameMain.cpp:50
-msgid "Quit"
-msgstr "Salir"
-
 #: ../src/gui/DialogSettings.cpp:67
 msgid "RRE"
 msgstr "RRE"
 
-#: ../src/gui/ViewerWindow.cpp:444
+#: ../src/gui/ViewerWindow.cpp:450
 msgid "Rcv Buffer:"
 msgstr "Búfer Rcpt:"
 
@@ -662,32 +702,28 @@ msgstr "Búfer Rcpt:"
 msgid "Receive Buffer Size (kB):"
 msgstr "Tamaño del búfer de recepción (kB):"
 
-#: ../src/gui/FrameMain.cpp:45 ../src/gui/FrameMain.cpp:124
-#: ../src/gui/MyFrameMain.cpp:1737 ../src/gui/MyFrameMain.cpp:1744
+#: ../src/gui/FrameMain.cpp:47 ../src/gui/FrameMain.cpp:122
+#: ../src/gui/MyFrameMain.cpp:1848 ../src/gui/MyFrameMain.cpp:1854
 msgid "Record Input"
 msgstr "Registro de entrada"
 
-#: ../src/gui/FrameMain.cpp:124
+#: ../src/gui/FrameMain.cpp:122
 msgid "Record mouse and keyboard input for later replay as a macro."
 msgstr ""
 "Graba la entrada del mouse y del teclado para reproducirla más tarde como "
 "una macro."
 
-#: ../src/gui/MyFrameMain.cpp:1799
-msgid "Recording user input..."
-msgstr "Grabación de la entrada del usuario..."
-
 #: ../src/gui/DialogNewConnection.cpp:86
 msgid "Repeater"
 msgstr "Repeater"
 
-#: ../src/gui/FrameMain.cpp:47 ../src/gui/FrameMain.cpp:126
-#: ../src/gui/MyFrameMain.cpp:476 ../src/gui/MyFrameMain.cpp:477
-#: ../src/gui/MyFrameMain.cpp:1830 ../src/gui/MyFrameMain.cpp:1831
+#: ../src/gui/FrameMain.cpp:49 ../src/gui/FrameMain.cpp:124
+#: ../src/gui/MyFrameMain.cpp:480 ../src/gui/MyFrameMain.cpp:481
+#: ../src/gui/MyFrameMain.cpp:1939 ../src/gui/MyFrameMain.cpp:1940
 msgid "Replay Input"
 msgstr "Repetición de la entrada"
 
-#: ../src/gui/FrameMain.cpp:126
+#: ../src/gui/FrameMain.cpp:124
 msgid ""
 "Replay a recorded mouse and keyboard input macro. If <Shift> is held down "
 "while clicking this button, the macro is replayed in a loop."
@@ -696,28 +732,23 @@ msgstr ""
 "presionado <Shift> mientras se hace clic en este botón, la macro se "
 "reproduce en un bucle."
 
-#: ../src/gui/MyFrameMain.cpp:483 ../src/gui/MyFrameMain.cpp:484
+#: ../src/gui/MyFrameMain.cpp:487
 msgid "Replay finished!"
 msgstr "¡Repetición finalizada!"
 
-#: ../src/gui/MyFrameMain.cpp:1881
-msgid "Replaying user input in loop..."
-msgstr "Reproducir la entrada del usuario en bucle..."
+#: ../src/gui/FrameMain.cpp:120
+msgid "Replicate mouse and keyboard input to all connections."
+msgstr "Replicar la entrada de ratón y teclado en todas las conexiones."
 
-#: ../src/gui/MyFrameMain.cpp:1883
-msgid "Replaying user input..."
-msgstr "Reproducir la entrada del usuario..."
-
-#: ../src/gui/FrameMain.cpp:93
+#: ../src/gui/FrameMain.cpp:100
 msgid "Request a Feature / Report a Bug"
 msgstr "Solicitar una función / Informar de un error"
 
-#: ../src/gui/MyFrameMain.cpp:546
+#: ../src/gui/MyFrameMain.cpp:549
 msgid "Reverse connection terminated."
 msgstr "Conexión entrante terminada."
 
-
-#: ../src/gui/FrameMain.cpp:87
+#: ../src/gui/FrameMain.cpp:94
 msgid "S&top Sharing Window"
 msgstr "Finalizar Compartir Ventana"
 
@@ -749,20 +780,20 @@ msgstr "Guardar estadísticas..."
 msgid "Save log as..."
 msgstr "Guardar registro como..."
 
-#: ../src/gui/MyFrameMain.cpp:1763
+#: ../src/gui/MyFrameMain.cpp:1873
 msgid "Save recorded input..."
 msgstr "Guardar la entrada grabada..."
 
-#: ../src/gui/MyFrameMain.cpp:1685
+#: ../src/gui/MyFrameMain.cpp:1434
 msgid "Save screenshot..."
 msgstr "Guardar captura de pantalla..."
 
-#: ../src/gui/MyFrameMain.cpp:974
+#: ../src/gui/MyFrameMain.cpp:998
 #, c-format
 msgid "Saving %s statistics..."
 msgstr "Guardando estadísticas %s..."
 
-#: ../src/gui/MyFrameMain.cpp:2067
+#: ../src/gui/MyFrameMain.cpp:2313
 msgid "Saving bookmark"
 msgstr "Guardar marcador"
 
@@ -789,21 +820,16 @@ msgstr ""
 "Aumentar el valor puede ayudar contra la pérdida de paquetes. Tenga en "
 "cuenta que el valor máximo depende del sistema operativo."
 
-#: ../src/gui/MyFrameMain.cpp:2621 ../src/gui/MyFrameMain.cpp:2626
+#: ../src/gui/MyFrameMain.cpp:2901 ../src/gui/MyFrameMain.cpp:2906
 msgid "Share a Window"
 msgstr "Compartir una ventana"
 
-#: ../src/gui/MyFrameMain.cpp:2661
-#, c-format
-msgid "Sharing window with %s"
-msgstr "Ventana compartida con %s"
-
-#: ../src/gui/FrameMain.cpp:37 ../src/gui/MyFrameMain.cpp:309
-#: ../src/gui/MyFrameMain.cpp:382 ../src/gui/MyFrameMain.cpp:559
+#: ../src/gui/FrameMain.cpp:37 ../src/gui/MyFrameMain.cpp:311
+#: ../src/gui/MyFrameMain.cpp:383 ../src/gui/MyFrameMain.cpp:562
 msgid "Show &Log"
 msgstr "Mostrar &registro"
 
-#: ../src/gui/FrameMain.cpp:91
+#: ../src/gui/FrameMain.cpp:98
 msgid "Show Help."
 msgstr "Mostrar Ayuda."
 
@@ -815,80 +841,60 @@ msgstr "Mostrar registro detallado."
 msgid "Socket Receive Buffer Size (kB):"
 msgstr "Tamaño del búfer de recepción del socket (kB):"
 
-#: ../src/gui/FrameMain.cpp:69
+#: ../src/gui/FrameMain.cpp:71
 msgid "South"
 msgstr "Sur"
 
-#: ../src/gui/MyFrameMain.cpp:2899
+#: ../src/gui/MyFrameMain.cpp:2832
 msgid "Split left"
 msgstr "Dividir a la izquierda"
 
-#: ../src/gui/MyFrameMain.cpp:2900
+#: ../src/gui/MyFrameMain.cpp:2833
 msgid "Split right"
 msgstr "Dividir a la derecha"
 
-#: ../src/gui/MyFrameMain.cpp:2902
+#: ../src/gui/MyFrameMain.cpp:2835
 msgid "Split to bottom"
 msgstr "Dividir hacia abajo"
 
-#: ../src/gui/MyFrameMain.cpp:2901
+#: ../src/gui/MyFrameMain.cpp:2834
 msgid "Split to top"
 msgstr "Dividir hacia arriba"
 
-#: ../src/gui/FrameMain.cpp:60 ../src/gui/ViewerWindow.cpp:431
+#: ../src/gui/FrameMain.cpp:62 ../src/gui/ViewerWindow.cpp:437
 msgid "Statistics"
 msgstr "Estadísticas"
 
-#: ../src/gui/FrameMain.cpp:105
-msgid "Status"
-msgstr "Estado"
-
-#: ../src/gui/MyFrameMain.cpp:1796 ../src/gui/MyFrameMain.cpp:1878
+#: ../src/gui/MyFrameMain.cpp:1906 ../src/gui/MyFrameMain.cpp:1986
 msgid "Stop"
 msgstr "Finalizar"
 
-#: ../src/gui/MyFrameMain.cpp:1797
+#: ../src/gui/MyFrameMain.cpp:1907
 msgid "Stop Recording"
 msgstr "Detener grabación"
 
-#: ../src/gui/MyFrameMain.cpp:1877
+#: ../src/gui/MyFrameMain.cpp:1985
 msgid "Stop Replaying"
 msgstr "Detener la reproducción"
 
-#: ../src/gui/FrameMain.cpp:87
+#: ../src/gui/FrameMain.cpp:94
 msgid "Stop Window Sharing."
 msgstr "Detener el uso compartido de ventanas."
 
-#: ../src/gui/MyFrameMain.cpp:1743
-msgid "Stopped recording user input!"
-msgstr "Se ha dejado de grabar la entrada del usuario."
-
-#: ../src/gui/MyFrameMain.cpp:1833
-msgid "Stopped replaying user input!"
-msgstr "Se ha detenido la reproducción de la entrada del usuario."
-
-#: ../src/gui/MyFrameMain.cpp:2702
-#, c-format
-msgid "Stopped sharing window with %s"
-msgstr "Ventana compartida detenida con %s"
-
-#: ../src/gui/MyFrameMain.cpp:2366
-msgid "Supported Encodings:"
-msgstr "Codificaciones admitidas:"
-
-#: ../src/gui/MyFrameMain.cpp:2356
+#: ../src/gui/MyFrameMain.cpp:2574
 msgid "Supported Security Types:"
 msgstr "Tipos de seguridad admitidos:"
 
-#: ../src/gui/FrameMain.cpp:41 ../src/gui/FrameMain.cpp:121
+#: ../src/gui/FrameMain.cpp:41 ../src/gui/FrameMain.cpp:117
+#: ../src/gui/MyFrameMain.cpp:2844
 msgid "Take Screenshot"
 msgstr "Hacer una captura de pantalla"
 
-#: ../src/gui/FrameMain.cpp:121
+#: ../src/gui/FrameMain.cpp:117
 msgid "Take a screenshot of the current connection."
 msgstr "Toma una captura de pantalla de la conexión actual."
 
-#: ../src/gui/FrameMain.cpp:35 ../src/gui/FrameMain.cpp:117
+#: ../src/gui/FrameMain.cpp:35 ../src/gui/FrameMain.cpp:113
 msgid "Terminate connection."
 msgstr "Finaliza la conexión."
 
@@ -896,7 +902,7 @@ msgstr "Finaliza la conexión."
 msgid "Text files (*.txt)|*.txt"
 msgstr "Archivos de texto (*.txt)|*.txt"
 
-#: ../src/gui/MyFrameMain.cpp:2625
+#: ../src/gui/MyFrameMain.cpp:2905
 msgid ""
 "The MultiVNC window will be minimized and a cross-shaped cursor will appear. "
 "Use it to select the window you want to share."
@@ -904,7 +910,7 @@ msgstr ""
 "La ventana MultiVNC se minimizará y aparecerá un cursor en forma de cruz. "
 "Utilícelo para seleccionar la ventana que desea compartir."
 
-#: ../src/gui/MyFrameMain.cpp:854
+#: ../src/gui/MyFrameMain.cpp:878
 #, c-format
 msgid ""
 "The fingerprint of the SSH server '%s' has changed since your last "
@@ -913,7 +919,16 @@ msgstr ""
 "¡La huella digital del servidor SSH '%s' ha cambiado desde su última "
 "conexión!"
 
-#: ../src/gui/MyFrameMain.cpp:894
+#: ../src/gui/MyDialogHelp.cpp:33
+msgid ""
+"The security types available to a connection depend on the build. See the "
+"'About' dialog for the list of supported types."
+msgstr ""
+"Los tipos de seguridad disponibles para una conexión dependen de la "
+"compilación. Consulte el diálogo 'Acerca de' para ver la lista de tipos "
+"compatibles."
+
+#: ../src/gui/MyFrameMain.cpp:918
 #, c-format
 msgid ""
 "The server's identity could not be verified automatically.\n"
@@ -945,7 +960,7 @@ msgstr ""
 "¿Desea confiar en este certificado y continuar? Seleccione \"Sí\" solo si "
 "está seguro de que la huella coincide con el servidor esperado."
 
-#: ../src/gui/MyFrameMain.cpp:922
+#: ../src/gui/MyFrameMain.cpp:946
 #, c-format
 msgid ""
 "This could indicate a security attack (e.g., a man-in-the-middle attack) or "
@@ -984,7 +999,7 @@ msgstr ""
 "¿Desea continuar de todas formas? Seleccione \"Sí\" solo si ha verificado "
 "manualmente la nueva huella."
 
-#: ../src/gui/MyFrameMain.cpp:858
+#: ../src/gui/MyFrameMain.cpp:882
 #, c-format
 msgid ""
 "This could indicate a security risk, such as a man-in-the-middle attack. It "
@@ -999,7 +1014,7 @@ msgstr ""
 "Huella esperada: SHA256:%s\n"
 "Huella recibida: SHA256:%s\n"
 
-#: ../src/gui/MyFrameMain.cpp:837
+#: ../src/gui/MyFrameMain.cpp:861
 #, c-format
 msgid ""
 "This is the first time you are connecting to the SSH server '%s'.\n"
@@ -1026,43 +1041,43 @@ msgstr ""
 msgid "Tight"
 msgstr "Tight"
 
-#: ../src/gui/MyFrameMain.cpp:2490 ../src/gui/MyFrameMain.cpp:2491
+#: ../src/gui/FrameMain.cpp:77 ../src/gui/MyFrameMain.cpp:2840
+msgid "Tile all connections"
+msgstr "Mosaico de todas las conexiones"
+
+#: ../src/gui/MyFrameMain.cpp:2694
 msgid "Timeout looking up IP address."
 msgstr "Tiempo de espera para buscar la dirección IP."
 
-#: ../src/gui/MyFrameMain.cpp:2451 ../src/gui/MyFrameMain.cpp:2452
+#: ../src/gui/MyFrameMain.cpp:2656
 msgid "Timeout looking up hostname."
 msgstr "Tiempo de espera para buscar el nombre de host."
 
-#: ../src/gui/FrameMain.cpp:129
+#: ../src/gui/FrameMain.cpp:127
 msgid "Toggle 1:1 view, disabling all scaling."
 msgstr "Cambie entre vista 1:1 y vista escalada."
 
-#: ../src/gui/FrameMain.cpp:131
+#: ../src/gui/FrameMain.cpp:129
 msgid "Toggle fullscreen view."
 msgstr "Alterna la vista de pantalla completa."
 
-#: ../src/gui/FrameMain.cpp:54
+#: ../src/gui/FrameMain.cpp:56
 msgid "Toolbar"
 msgstr "Barra de herramientas"
-
-#: ../src/gui/MyFrameMain.cpp:2907
-msgid "Tile all connections"
-msgstr "Mosaico de todas las conexiones"
 
 #: ../src/gui/DialogSettings.cpp:79
 msgid "Ultra"
 msgstr "Ultra"
 
-#: ../src/gui/MyFrameMain.cpp:909
+#: ../src/gui/FrameMain.cpp:79 ../src/gui/MyFrameMain.cpp:2841
 msgid "Untile all connections"
 msgstr "Deshacer mosaico de todas las conexiones"
 
-#: ../src/gui/MyFrameMain.cpp:909
+#: ../src/gui/MyFrameMain.cpp:933
 msgid "Unverified Server Certificate"
 msgstr "Certificado de servidor no verificado"
 
-#: ../src/gui/ViewerWindow.cpp:438
+#: ../src/gui/ViewerWindow.cpp:444
 msgid "Updates/s:"
 msgstr "Actualizaciónes/s:"
 
@@ -1099,43 +1114,57 @@ msgstr ""
 "pérdidas, por lo que el nivel de calidad 0 no siempre significa una calidad "
 "de imagen inaceptable."
 
-#: ../src/gui/MyFrameMain.cpp:2358
-msgid "VNC Authentication"
-msgstr "Autenticación VNC"
-
 #: ../src/gui/DialogNewConnection.cpp:31
 msgid "VNC Port"
 msgstr "Puerto VNC"
 
-#: ../src/gui/DialogNewConnection.cpp:26 ../src/gui/MyFrameMain.cpp:2423
+#: ../src/gui/DialogNewConnection.cpp:26
 msgid "VNC Server"
 msgstr "Servidor VNC"
 
-#: ../src/gui/MyFrameMain.cpp:844
+#: ../src/gui/MyFrameMain.cpp:868
 msgid "Verify SSH Server Identity"
 msgstr "Verificar la identidad del servidor SSH"
 
-#: ../src/gui/FrameMain.cpp:77 ../src/gui/FrameMain.cpp:129
+#: ../src/gui/FrameMain.cpp:84 ../src/gui/FrameMain.cpp:127
 msgid "View 1:1"
 msgstr "Vista 1:1"
 
-#: ../src/gui/MyFrameMain.cpp:919
+#: ../src/gui/MyFrameMain.cpp:943
 msgid ""
 "WARNING: The server's certificate does NOT match the expected fingerprint."
 msgstr ""
 "ADVERTENCIA: El certificado del servidor NO coincide con la huella digital "
 "esperada."
 
-#: ../src/gui/FrameMain.cpp:67
+#: ../src/gui/FrameMain.cpp:69
 msgid "West"
 msgstr "Oeste"
 
-#: ../src/gui/FrameMain.cpp:89 ../src/gui/MyFrameMain.cpp:132
-#: ../src/gui/MyFrameMain.cpp:135
+#: ../src/gui/MyDialogHelp.cpp:32
+msgid ""
+"When connecting through an UltraVNC repeater, set host and port to the "
+"repeater and enter the repeater's session ID in the 'Session ID' field."
+msgstr ""
+"Al conectarse a través de un repetidor UltraVNC, configure el host y el "
+"puerto al repetidor e introduzca el ID de sesión del repetidor en el campo "
+"'ID de sesión'."
+
+#: ../src/gui/MyDialogHelp.cpp:36
+msgid ""
+"When you start listening, a new tab shows the port that MultiVNC listens on, "
+"starting with 5500. The VNC server has to connect to this machine on that "
+"port."
+msgstr ""
+"Al empezar a escuchar, una nueva pestaña muestra el puerto en el que escucha "
+"MultiVNC, empezando por el 5500. El servidor VNC tiene que conectarse a esta "
+"máquina en ese puerto."
+
+#: ../src/gui/FrameMain.cpp:96 ../src/gui/MyFrameMain.cpp:147
 msgid "Window &Sharing"
 msgstr "&Compartir Ventana"
 
-#: ../src/gui/MyFrameMain.cpp:690
+#: ../src/gui/MyFrameMain.cpp:693
 msgid ""
 "Window share helper exited without an associated connection. That should not "
 "happen."
@@ -1143,15 +1172,11 @@ msgstr ""
 "El asistente para compartir ventanas salió sin una conexión asociada. Eso no "
 "debería suceder."
 
-#: ../src/gui/MyFrameMain.cpp:2652
-msgid "Window sharing helper execution failed."
-msgstr "Fallo en la ejecución del asistente de compartición de ventanas."
-
-#: ../src/gui/MyFrameMain.cpp:702
+#: ../src/gui/MyFrameMain.cpp:705
 msgid "Window sharing stopped. Shared window was closed."
 msgstr "La ventana compartida se detuvo. Se ha cerrado la ventana compartida."
 
-#: ../src/gui/MyFrameMain.cpp:696
+#: ../src/gui/MyFrameMain.cpp:699
 #, c-format
 msgid ""
 "Window sharing with %s stopped. Either the other side does not support "
@@ -1163,6 +1188,10 @@ msgstr ""
 #: ../src/gui/DialogSettings.cpp:100
 msgid "Write VNC log to logfile (MultiVNC.log)"
 msgstr "Escribir el registro de VNC en un archivo de registro (MultiVNC.log)"
+
+#: ../src/gui/MyDialogHelp.cpp:37
+msgid "You can listen on multiple ports at the same time, one per tab."
+msgstr "Puede escuchar en varios puertos al mismo tiempo, uno por pestaña."
 
 #: ../src/gui/DialogSettings.cpp:75
 msgid "ZRLE"
@@ -1180,7 +1209,7 @@ msgstr "Zlib"
 msgid "ZlibHex"
 msgstr "ZlibHex"
 
-#: ../src/VNCConn.cpp:97
+#: ../src/VNCConn.cpp:98
 msgid "libsshtunnel initialization failed"
 msgstr "Falló la inicialización de libsshtunnel"
 
