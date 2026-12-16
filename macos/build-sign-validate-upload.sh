@@ -25,13 +25,6 @@
     exit 1
 }
 
-HOST_ARCH=$(uname -m)
-if [ "$HOST_ARCH" = "arm64" ] && ! arch -x86_64 /usr/bin/true 2>/dev/null; then
-    echo "Building the x86_64 slice on Apple Silicon requires Rosetta 2."
-    echo "Install it via: softwareupdate --install-rosetta --agree-to-license"
-    exit 1
-fi
-
 set -e
 
 # start from a clean state for reproducible builds
@@ -48,24 +41,19 @@ build_arch() {
     # Conan's arch setting for Apple Silicon is armv8, while CMake/lipo call it arm64
     CONAN_ARCH=$ARCH
     [ "$ARCH" = "arm64" ] && CONAN_ARCH=armv8
-    # on Apple Silicon, run the x86_64 slice under Rosetta so host tools are x86_64
-    ROSETTA=""
-    if [ "$HOST_ARCH" = "arm64" ] && [ "$ARCH" = "x86_64" ]; then
-        ROSETTA="arch -x86_64"
-    fi
 
     echo
     echo "Install build deps for $ARCH"
     echo
-    $ROSETTA conan install ../.. --output-folder=$BUILD_DIR --build=missing -s os.version=$MIN_MACOS_VERSION -s arch=$CONAN_ARCH -s build_type=Release
+    conan install ../.. --output-folder=$BUILD_DIR --build=missing -s os.version=$MIN_MACOS_VERSION -s arch=$CONAN_ARCH -s build_type=Release
 
     echo
     echo "Build release app bundle for $ARCH"
     echo
     cd $BUILD_DIR
-    MACOSX_DEPLOYMENT_TARGET=$MIN_MACOS_VERSION $ROSETTA cmake ../../.. -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_ARCHITECTURES=$ARCH -DCMAKE_TOOLCHAIN_FILE=conan_toolchain.cmake -DCMAKE_SYSTEM_IGNORE_PREFIX_PATH="/usr/local;/opt/homebrew"
+    MACOSX_DEPLOYMENT_TARGET=$MIN_MACOS_VERSION cmake ../../.. -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_ARCHITECTURES=$ARCH -DCMAKE_TOOLCHAIN_FILE=conan_toolchain.cmake -DCMAKE_SYSTEM_IGNORE_PREFIX_PATH="/usr/local;/opt/homebrew"
     make -j$(sysctl -n hw.ncpu)
-    $ROSETTA cmake --install . --prefix .
+    cmake --install . --prefix .
     cd ..
 }
 
