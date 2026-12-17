@@ -1,4 +1,5 @@
 #include "MyDialogHelp.h"
+#include <wx/scrolwin.h>
 
 
 MyDialogHelp::MyDialogHelp(wxWindow* parent): DialogHelp(parent, wxID_ANY, _("MultiVNC Help"))
@@ -7,16 +8,12 @@ MyDialogHelp::MyDialogHelp(wxWindow* parent): DialogHelp(parent, wxID_ANY, _("Mu
     notebook_help->GetToolBar()->SetWindowStyleFlag(notebook_help->GetToolBar()->GetWindowStyleFlag() | wxTB_NOICONS);
 
     const auto add_page = [this](const wxString& title, const wxArrayString& paragraphs) {
-        wxPanel* page = new wxPanel(notebook_help, wxID_ANY);
+        wxScrolledWindow* page = new wxScrolledWindow(notebook_help, wxID_ANY);
+        page->SetScrollRate(0, 10);
         wxBoxSizer* sizer = new wxBoxSizer(wxVERTICAL);
         for (size_t i = 0; i < paragraphs.GetCount(); ++i) {
-#if wxCHECK_VERSION(3,3,0)
-            wxStaticText* label = new wxStaticText(page, wxID_ANY, paragraphs[i], wxDefaultPosition, wxDefaultSize, wxST_WRAP);
-#else
-            // wxST_WRAP needs wx >= 3.3, wrap at a fixed width instead
             wxStaticText* label = new wxStaticText(page, wxID_ANY, paragraphs[i]);
             label->Wrap(FromDIP(480));
-#endif
             sizer->Add(label, 0, wxALL|wxEXPAND, 6);
         }
         page->SetSizer(sizer);
