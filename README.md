@@ -113,3 +113,11 @@ See the [Android version's README](android/README.md).
 You can get a modified libvncserver/libvncclient at
 https://github.com/LibVNC/libvncserver/tree/multicastvnc -
 this is the same library that MultiVNC uses internally.
+
+
+## Known Issues
+
+* When connecting to very old VNC servers (e.g. TightVNC 1.3.x for Windows),
+  enabling the statistics display can cause screen updates to get lost,
+  leaving the remote screen partially stale. Disable statistics when
+  connecting to such servers.
