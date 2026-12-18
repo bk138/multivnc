@@ -37,6 +37,10 @@ MyDialogHelp::MyDialogHelp(wxWindow* parent): DialogHelp(parent, wxID_ANY, _("Mu
                                           _("'Replay Input' replays a previously recorded macro. Hold Shift while clicking it to repeat the macro in a loop."),
                                           _("'Multi-Sync Input' replicates mouse and keyboard input to all open connections.")});
 
+    add_page(_("Statistics"), {_("The statistics display shows received framebuffer updates per second, the effective (uncompressed) data rate and the round-trip latency, sampled about once per second. For multicast connections, loss and retransmission rates and the receive buffer fill are shown as well."),
+                               _("Latency is measured by sending a small request to the server roughly once per second. Servers supporting the xvp extension answer with a lightweight reply; other servers are asked for a single framebuffer pixel instead."),
+                               _("Note: a few very old servers (e.g. TightVNC 1.3.x for Windows) handle this request incorrectly and can lose pending screen updates while statistics are enabled. If the remote screen does not update correctly, try disabling statistics.")});
+
     SetMinSize(FromDIP(wxSize(480, 320)));
     SetSize(FromDIP(wxSize(800, 450)));
     Centre();

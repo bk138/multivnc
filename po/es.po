@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MultiVNC\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-16 23:55+0100\n"
-"PO-Revision-Date: 2026-02-08 18:23+0100\n"
+"POT-Creation-Date: 2026-12-18 16:25+0100\n"
+"PO-Revision-Date: 2026-12-18 16:25+0100\n"
 "Last-Translator: Christian Beier <info@christianbeier.net>\n"
 "Language-Team: \n"
 "Language: es\n"
@@ -91,7 +91,7 @@ msgstr "&Compartir una ventana"
 msgid "&View"
 msgstr "Ver"
 
-#: ../src/gui/MyDialogHelp.cpp:41
+#: ../src/gui/MyDialogHelp.cpp:38
 msgid ""
 "'Multi-Sync Input' replicates mouse and keyboard input to all open "
 "connections."
@@ -99,7 +99,7 @@ msgstr ""
 "'Entrada Multi-Sync' replica la entrada de ratón y teclado en todas las "
 "conexiones abiertas."
 
-#: ../src/gui/MyDialogHelp.cpp:39
+#: ../src/gui/MyDialogHelp.cpp:36
 msgid ""
 "'Record Input' records all mouse and keyboard input of the current "
 "connection. Stop recording to save the input to a file for later replay."
@@ -108,7 +108,7 @@ msgstr ""
 "conexión actual. Detenga la grabación para guardar la entrada en un archivo "
 "para reproducirla más tarde."
 
-#: ../src/gui/MyDialogHelp.cpp:40
+#: ../src/gui/MyDialogHelp.cpp:37
 msgid ""
 "'Replay Input' replays a previously recorded macro. Hold Shift while "
 "clicking it to repeat the macro in a loop."
@@ -171,7 +171,7 @@ msgstr "No se puede marcar una conexión inversa."
 msgid "Change preferences."
 msgstr "Cambiar preferencias."
 
-#: ../src/gui/MyDialogHelp.cpp:31
+#: ../src/gui/MyDialogHelp.cpp:28
 msgid ""
 "Check 'SSH Tunnel' to tunnel the connection through an SSH server. In this "
 "case, set the VNC host and port as reachable from the SSH server, e.g. "
@@ -233,7 +233,7 @@ msgstr "Conectado a %s a través de %s, esperando al peer %s"
 msgid "Connected to %s, waiting for peer %s"
 msgstr "Conectado a %s, esperando a peer %s"
 
-#: ../src/gui/MyDialogHelp.cpp:30
+#: ../src/gui/MyDialogHelp.cpp:27
 msgid "Connecting"
 msgstr "Conectar"
 
@@ -260,7 +260,7 @@ msgstr "Conexión a %s:%s terminada."
 msgid "Connections"
 msgstr "Conexiones"
 
-#: ../src/gui/MyDialogHelp.cpp:28
+#: ../src/gui/MyDialogHelp.cpp:25
 msgid ""
 "Connections can be added to the bookmarks list via the 'Bookmarks' menu and "
 "opened again later from there."
@@ -352,7 +352,7 @@ msgstr "Desconecte"
 msgid "Discovered Servers"
 msgstr "Servidores descubiertos"
 
-#: ../src/gui/MyDialogHelp.cpp:27
+#: ../src/gui/MyDialogHelp.cpp:24
 msgid ""
 "Each open connection is shown as a tab. A blue icon on the tab label means "
 "you are running in unicast mode, a green icon means you are running in "
@@ -483,7 +483,7 @@ msgstr "Pantalla completa\tF11"
 msgid "GAAH! Got an unhandled exception! This should not happen."
 msgstr "¡Tengo una excepción no manejada! Esto no debería ocurrir."
 
-#: ../src/gui/MyDialogHelp.cpp:26
+#: ../src/gui/MyDialogHelp.cpp:23
 msgid "Getting Started"
 msgstr "Primeros pasos"
 
@@ -495,7 +495,7 @@ msgstr "Agarrar teclado"
 msgid "Hextile"
 msgstr "Hextile"
 
-#: ../src/gui/MyDialogHelp.cpp:26
+#: ../src/gui/MyDialogHelp.cpp:23
 msgid ""
 "If there are VNC servers advertising themselves via ZeroConf, you can select "
 "a host in the 'Available VNC Servers' list. Otherwise, use the 'Connect' "
@@ -515,7 +515,7 @@ msgstr ""
 "conectará. Por ejemplo, configúrelo como localhost cuando el servidor VNC "
 "esté en el mismo host que el servidor SSH."
 
-#: ../src/gui/MyDialogHelp.cpp:30
+#: ../src/gui/MyDialogHelp.cpp:27
 msgid ""
 "In the 'Connect' dialog, enter the host name or IP address of the VNC server "
 "and, optionally, its port. If no port is given, the default port 5900 is "
@@ -533,6 +533,17 @@ msgstr ""
 "Intercepta todas las entradas de teclado. Permite utilizar teclas especiales "
 "que, de otro modo, serían interpretadas por el ordenador local."
 
+#: ../src/gui/MyDialogHelp.cpp:41
+msgid ""
+"Latency is measured by sending a small request to the server roughly once "
+"per second. Servers supporting the xvp extension answer with a lightweight "
+"reply; other servers are asked for a single framebuffer pixel instead."
+msgstr ""
+"La latencia se mide enviando una petición pequeña al servidor "
+"aproximadamente una vez por segundo. Los servidores que admiten la "
+"extensión xvp responden con una contestación ligera; a los demás se les "
+"pide en cambio un único píxel del framebuffer."
+
 #: ../src/gui/ViewerWindow.cpp:446
 msgid "Latency ms:"
 msgstr "Latencia ms:"
@@ -541,7 +552,7 @@ msgstr "Latencia ms:"
 msgid "Listen"
 msgstr "Conexión entrante"
 
-#: ../src/gui/MyDialogHelp.cpp:35
+#: ../src/gui/MyDialogHelp.cpp:32
 msgid "Listen Mode"
 msgstr "Modo de escucha"
 
@@ -549,7 +560,7 @@ msgstr "Modo de escucha"
 msgid "Listen for an incoming connection."
 msgstr "Espere una conexión entrante."
 
-#: ../src/gui/MyDialogHelp.cpp:35
+#: ../src/gui/MyDialogHelp.cpp:32
 msgid ""
 "Listen mode, also known as Reverse VNC, lets a VNC server connect to you "
 "instead of you connecting to the server."
@@ -577,7 +588,7 @@ msgstr "Ratio de pérdidas:"
 msgid "Lossy Encodings Settings"
 msgstr "Ajustes de codificación con pérdidas"
 
-#: ../src/gui/MyDialogHelp.cpp:39
+#: ../src/gui/MyDialogHelp.cpp:36
 msgid "Macros and Multi-Sync"
 msgstr "Macros y Multi-Sync"
 
@@ -593,7 +604,7 @@ msgstr "Entrada Multi-Sync\tCtrl-M"
 msgid "MultiVNC"
 msgstr "MultiVNC"
 
-#: ../src/gui/DialogHelp.cpp:23 ../src/gui/MyDialogHelp.cpp:4
+#: ../src/gui/DialogHelp.cpp:23 ../src/gui/MyDialogHelp.cpp:5
 msgid "MultiVNC Help"
 msgstr "Ayuda de MultiVNC"
 
@@ -636,6 +647,19 @@ msgstr "Ninguna seleccionada"
 #: ../src/gui/FrameMain.cpp:65
 msgid "North"
 msgstr "Norte"
+
+#: ../src/gui/MyDialogHelp.cpp:42
+msgid ""
+"Note: a few very old servers (e.g. TightVNC 1.3.x for Windows) handle this "
+"request incorrectly and can lose pending screen updates while statistics are "
+"enabled. If the remote screen does not update correctly, try disabling "
+"statistics."
+msgstr ""
+"Nota: unos pocos servidores muy antiguos (p. ej. TightVNC 1.3.x para "
+"Windows) manejan esta petición de forma incorrecta y pueden perder "
+"actualizaciones de pantalla pendientes mientras las estadísticas estén "
+"activadas. Si la pantalla remota no se actualiza correctamente, prueba a "
+"desactivar las estadísticas."
 
 #: ../src/gui/MyFrameMain.cpp:986 ../src/gui/MyFrameMain.cpp:1862
 msgid "Nothing to save!"
@@ -861,7 +885,8 @@ msgstr "Dividir hacia abajo"
 msgid "Split to top"
 msgstr "Dividir hacia arriba"
 
-#: ../src/gui/FrameMain.cpp:62 ../src/gui/ViewerWindow.cpp:437
+#: ../src/gui/FrameMain.cpp:62 ../src/gui/MyDialogHelp.cpp:40
+#: ../src/gui/ViewerWindow.cpp:437
 msgid "Statistics"
 msgstr "Estadísticas"
 
@@ -919,7 +944,7 @@ msgstr ""
 "¡La huella digital del servidor SSH '%s' ha cambiado desde su última "
 "conexión!"
 
-#: ../src/gui/MyDialogHelp.cpp:33
+#: ../src/gui/MyDialogHelp.cpp:30
 msgid ""
 "The security types available to a connection depend on the build. See the "
 "'About' dialog for the list of supported types."
@@ -959,6 +984,19 @@ msgstr ""
 "\n"
 "¿Desea confiar en este certificado y continuar? Seleccione \"Sí\" solo si "
 "está seguro de que la huella coincide con el servidor esperado."
+
+#: ../src/gui/MyDialogHelp.cpp:40
+msgid ""
+"The statistics display shows received framebuffer updates per second, the "
+"effective (uncompressed) data rate and the round-trip latency, sampled about "
+"once per second. For multicast connections, loss and retransmission rates "
+"and the receive buffer fill are shown as well."
+msgstr ""
+"La vista de estadísticas muestra las actualizaciones de framebuffer "
+"recibidas por segundo, la tasa de datos efectiva (sin comprimir) y la "
+"latencia de ida y vuelta, muestreadas aproximadamente una vez por segundo. "
+"En las conexiones multicast también se muestran las tasas de pérdida y "
+"retransmisión, así como el nivel de llenado del búfer de recepción."
 
 #: ../src/gui/MyFrameMain.cpp:946
 #, c-format
@@ -1141,7 +1179,7 @@ msgstr ""
 msgid "West"
 msgstr "Oeste"
 
-#: ../src/gui/MyDialogHelp.cpp:32
+#: ../src/gui/MyDialogHelp.cpp:29
 msgid ""
 "When connecting through an UltraVNC repeater, set host and port to the "
 "repeater and enter the repeater's session ID in the 'Session ID' field."
@@ -1150,7 +1188,7 @@ msgstr ""
 "puerto al repetidor e introduzca el ID de sesión del repetidor en el campo "
 "'ID de sesión'."
 
-#: ../src/gui/MyDialogHelp.cpp:36
+#: ../src/gui/MyDialogHelp.cpp:33
 msgid ""
 "When you start listening, a new tab shows the port that MultiVNC listens on, "
 "starting with 5500. The VNC server has to connect to this machine on that "
@@ -1189,7 +1227,7 @@ msgstr ""
 msgid "Write VNC log to logfile (MultiVNC.log)"
 msgstr "Escribir el registro de VNC en un archivo de registro (MultiVNC.log)"
 
-#: ../src/gui/MyDialogHelp.cpp:37
+#: ../src/gui/MyDialogHelp.cpp:34
 msgid "You can listen on multiple ports at the same time, one per tab."
 msgstr "Puede escuchar en varios puertos al mismo tiempo, uno por pestaña."
 
@@ -1213,5 +1251,5 @@ msgstr "ZlibHex"
 msgid "libsshtunnel initialization failed"
 msgstr "Falló la inicialización de libsshtunnel"
 
-msgid "translator-credits"
-msgstr "Christian Beier <multivnc@christianbeier.net>"
+#~ msgid "translator-credits"
+#~ msgstr "Christian Beier <multivnc@christianbeier.net>"
