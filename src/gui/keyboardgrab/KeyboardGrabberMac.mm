@@ -2,8 +2,10 @@
 #include <ApplicationServices/ApplicationServices.h>
 #include <CoreGraphics/CGEvent.h>
 #include <dispatch/dispatch.h>
+#include <wx/app.h>
 #include <wx/intl.h>
 #include <wx/log.h>
+#include <wx/msgdlg.h>
 #include <wx/osx/core/cfstring.h>
 #include "KeyboardGrabber.h"
 
@@ -367,8 +369,23 @@ bool KeyboardGrabber::hasPermission()
 
 void KeyboardGrabber::showPermissionDialog()
 {
-    NSDictionary* options = @{(__bridge NSString*)kAXTrustedCheckOptionPrompt: @YES};
-    AXIsProcessTrustedWithOptions((__bridge CFDictionaryRef)options);
+    wxMessageDialog dialog(nullptr,
+                           wxString::Format(_("To intercept keyboard input, this app must be enabled in the Accessibility list.\n"
+                                             "\n"
+                                             "Click \"Open System Settings\", then switch on \"%s\" under Privacy & Security > Accessibility.\n"
+                                             "\n"
+                                             "If it is not in the list yet, add it using the + button and select:\n"
+                                             "%s\n"
+                                             "\n"
+                                             "When done, switch keyboard grabbing back on."),
+                                            wxTheApp->GetAppDisplayName(),
+                                            wxString::FromUTF8([[[NSBundle mainBundle] bundlePath] UTF8String])),
+                           wxString::Format(_("%s needs the Accessibility permission"), wxTheApp->GetAppDisplayName()),
+                           wxYES_NO | wxICON_INFORMATION);
+    dialog.SetYesNoLabels(_("Open System Settings"), _("Not now"));
+    if (dialog.ShowModal() == wxID_YES)
+        [[NSWorkspace sharedWorkspace] openURL:
+            [NSURL URLWithString:@"x-apple.systempreferences:com.apple.preference.security?Privacy_Accessibility"]];
 }
 
 
