@@ -1,6 +1,8 @@
 #include <AppKit/AppKit.h>
 #include <ApplicationServices/ApplicationServices.h>
 #include <CoreGraphics/CGEvent.h>
+#include <dispatch/dispatch.h>
+#include <wx/intl.h>
 #include <wx/log.h>
 #include <wx/osx/core/cfstring.h>
 #include "KeyboardGrabber.h"
@@ -300,28 +302,45 @@ static CGEventRef keyboardEventCallback(CGEventTapProxy proxy, CGEventType type,
         return event;
     }
 
-    NSEvent* nsevent = [NSEvent eventWithCGEvent:event];
-    wxLogDebug("KeyboardGrabber::keyboardEventCallback: nsEvent=%p", nsevent);
+    // An exception escaping this callback would be swallowed silently by the
+    // event tap machinery, with the event consumed without being forwarded.
+    @try {
+        NSEvent* nsevent = [NSEvent eventWithCGEvent:event];
+        wxLogDebug("KeyboardGrabber::keyboardEventCallback: nsEvent=%p", nsevent);
 
-    wxKeyEvent wxevent(wxEVT_KEY_DOWN);
-    SetupKeyEvent(wxevent, nsevent, nullptr, window);
+        wxKeyEvent wxevent(wxEVT_KEY_DOWN);
+        SetupKeyEvent(wxevent, nsevent, nullptr, window);
 
-    wxLogDebug("KeyboardGrabber::keyboardEventCallback: wxEvent eventType=%d keyCode=%ld rawCode=%d",
-               wxevent.GetEventType(), wxevent.m_keyCode, wxevent.m_rawCode);
+        wxLogDebug("KeyboardGrabber::keyboardEventCallback: wxEvent eventType=%d keyCode=%ld rawCode=%d",
+                   wxevent.GetEventType(), wxevent.m_keyCode, wxevent.m_rawCode);
 
-    bool handled = window->HandleWindowEvent(wxevent);
+        bool handled = window->HandleWindowEvent(wxevent);
 
-    // try CHAR event for unhandled down key
-    if (!handled && wxevent.GetEventType() == wxEVT_KEY_DOWN)
-    {
-        NSString* chars = [nsevent characters];
-        if ([chars length] > 0)
+        // try CHAR event for unhandled down key
+        if (!handled && wxevent.GetEventType() == wxEVT_KEY_DOWN)
         {
-            wxKeyEvent charEvent(wxEVT_CHAR);
-            SetupKeyEvent(charEvent, nsevent, chars, window);
-            wxLogDebug("KeyboardGrabber::keyboardEventCallback: sending CHAR event for '%s'", wxCFStringRef::AsString(chars).c_str());
-            window->HandleWindowEvent(charEvent);
+            NSString* chars = [nsevent characters];
+            if ([chars length] > 0)
+            {
+                wxKeyEvent charEvent(wxEVT_CHAR);
+                SetupKeyEvent(charEvent, nsevent, chars, window);
+                wxLogDebug("KeyboardGrabber::keyboardEventCallback: sending CHAR event for '%s'", wxCFStringRef::AsString(chars).c_str());
+                window->HandleWindowEvent(charEvent);
+            }
         }
+    }
+    @catch (NSException *exception) {
+        // Defer: a modal dialog must not run inside the tap callback, as it
+        // pumps the run loop and would re-enter this callback. The user has to
+        // untoggle keyboard grabbing to release the grab.
+        dispatch_async(dispatch_get_main_queue(), ^{
+            // notify the user, this is nothing they can fix themselves
+            wxLogError(_("An error occurred while forwarding keyboard input to the VNC session.\n"
+                         "Please disable and re-enable keyboard grabbing. If the problem persists, report this as a bug.\n\n"
+                         "%s: %s"),
+                       wxString::FromUTF8([[exception name] UTF8String]),
+                       wxString::FromUTF8([[exception reason] UTF8String]));
+        });
     }
 
     // Return nullptr to prevent the event from being processed further
