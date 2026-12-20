@@ -8,6 +8,16 @@
 #include "KeyboardGrabber.h"
 
 
+// The following method is implemented by wxWidgets in src/osx/cocoa/window.mm
+// as a category on NSEvent (OsGuiUtilsAdditions). It has no public header, so
+// we declare it here in order to call it.
+// NOTE: this is wx-internal API and its signature may change between wx
+// versions without notice (it did before: wx 3.2 had a no-argument variant).
+@interface NSEvent (OsGuiUtilsAdditions)
+- (NSString*) charactersIgnoringModifiersIncludingShift:(int)eventType;
+@end
+
+
 // taken from wxWidgets src/osx/cocoa/window.mm at 6026d2f609656fa44df0efbaeee98b15e54931bd
 static long wxOSXTranslateCocoaKey( NSEvent* event, int eventType )
 {
@@ -15,7 +25,7 @@ static long wxOSXTranslateCocoaKey( NSEvent* event, int eventType )
 
     if ([event type] != NSFlagsChanged)
     {
-        NSString* s = [event charactersIgnoringModifiersIncludingShift];
+        NSString* s = [event charactersIgnoringModifiersIncludingShift:eventType];
         // backspace char reports as delete w/modifiers for some reason
         if ([s length] == 1)
         {
@@ -206,7 +216,8 @@ static void SetupKeyEvent(wxKeyEvent &wxevent , NSEvent * nsEvent, NSString* cha
     wxString chars;
     if ( eventType != NSFlagsChanged )
     {
-        NSString* nschars = [[nsEvent charactersIgnoringModifiersIncludingShift] uppercaseString];
+        NSString* nschars = [[nsEvent charactersIgnoringModifiersIncludingShift:
+            wxevent.GetEventType()] uppercaseString];
         if ( charString )
         {
             // if charString is set, it did not come from key up / key down
