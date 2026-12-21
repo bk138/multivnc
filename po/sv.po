@@ -1233,5 +1233,5 @@ msgstr "ZlibHex"
 msgid "libsshtunnel initialization failed"
 msgstr "libsshtunnel-initieringen misslyckades"
 
-#~ msgid "translator-credits"
-#~ msgstr "Åke Engelbrektson <eson@svenskasprakfiler.se>"
+msgid "translator-credits"
+msgstr "Åke Engelbrektson <eson@svenskasprakfiler.se>"

@@ -1251,5 +1251,5 @@ msgstr "ZlibHex"
 msgid "libsshtunnel initialization failed"
 msgstr "Falló la inicialización de libsshtunnel"
 
-#~ msgid "translator-credits"
-#~ msgstr "Christian Beier <multivnc@christianbeier.net>"
+msgid "translator-credits"
+msgstr "Christian Beier <multivnc@christianbeier.net>"
