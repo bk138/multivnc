@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MultiVNC\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 16:25+0100\n"
-"PO-Revision-Date: 2026-12-18 16:25+0100\n"
+"POT-Creation-Date: 2026-12-21 20:21+0100\n"
+"PO-Revision-Date: 2026-12-21 20:24+0100\n"
 "Last-Translator: Christian Beier <info@christianbeier.net>\n"
 "Language-Team: \n"
 "Language: sv\n"
@@ -42,6 +42,11 @@ msgstr "%s Fel"
 #, c-format
 msgid "%s Information"
 msgstr "%s Information"
+
+#: ../src/gui/keyboardgrab/KeyboardGrabberMac.mm:383
+#, c-format
+msgid "%s needs the Accessibility permission"
+msgstr "%s behöver behörighet för Hjälpmedel"
 
 #: ../src/gui/FrameMain.cpp:88
 msgid "&Add Bookmark"
@@ -132,6 +137,22 @@ msgstr "Lyssnar på port"
 #: ../src/gui/DialogNewConnection.cpp:92
 msgid "Advanced"
 msgstr "Avancerad"
+
+#: ../src/gui/keyboardgrab/KeyboardGrabberMac.mm:351
+#, c-format
+msgid ""
+"An error occurred while forwarding keyboard input to the VNC session.\n"
+"Please disable and re-enable keyboard grabbing. If the problem persists, "
+"report this as a bug.\n"
+"\n"
+"%s: %s"
+msgstr ""
+"Ett fel uppstod när tangentbordsinmatningen vidarebefordrades till VNC-"
+"sessionen.\n"
+"Inaktivera och aktivera tangentbordsfångsten igen. Om problemet kvarstår, "
+"rapportera det som ett fel.\n"
+"\n"
+"%s: %s"
 
 #: ../src/gui/FrameMain.cpp:77
 msgid "Arrange all open connections in a tiled layout"
@@ -533,9 +554,9 @@ msgid ""
 "per second. Servers supporting the xvp extension answer with a lightweight "
 "reply; other servers are asked for a single framebuffer pixel instead."
 msgstr ""
-"Svarstiden mäts genom att en liten förfrågan skickas till servern ungefär "
-"en gång i sekunden. Servrar som stöder xvp-tillägget svarar med ett litet "
-"svar; från övriga servrar begärs i stället en enda framebuffer-pixel."
+"Svarstiden mäts genom att en liten förfrågan skickas till servern ungefär en "
+"gång i sekunden. Servrar som stöder xvp-tillägget svarar med ett litet svar; "
+"från övriga servrar begärs i stället en enda framebuffer-pixel."
 
 #: ../src/gui/ViewerWindow.cpp:446
 msgid "Latency ms:"
@@ -641,6 +662,10 @@ msgstr "Ingen vald"
 msgid "North"
 msgstr "Norr"
 
+#: ../src/gui/keyboardgrab/KeyboardGrabberMac.mm:385
+msgid "Not now"
+msgstr "Inte nu"
+
 #: ../src/gui/MyDialogHelp.cpp:42
 msgid ""
 "Note: a few very old servers (e.g. TightVNC 1.3.x for Windows) handle this "
@@ -650,8 +675,8 @@ msgid ""
 msgstr ""
 "Obs: några mycket gamla servrar (t.ex. TightVNC 1.3.x för Windows) hanterar "
 "denna förfrågan felaktigt och kan tappa väntande skärmuppdateringar medan "
-"statistiken är aktiverad. Om fjärrskärmen inte uppdateras korrekt, prova "
-"att inaktivera statistiken."
+"statistiken är aktiverad. Om fjärrskärmen inte uppdateras korrekt, prova att "
+"inaktivera statistiken."
 
 #: ../src/gui/MyFrameMain.cpp:986 ../src/gui/MyFrameMain.cpp:1862
 msgid "Nothing to save!"
@@ -660,6 +685,10 @@ msgstr "Inget att spara!"
 #: ../src/gui/DialogNewConnection.cpp:72
 msgid "Open Private Key"
 msgstr "Öppna privat nyckel"
+
+#: ../src/gui/keyboardgrab/KeyboardGrabberMac.mm:385
+msgid "Open System Settings"
+msgstr "Öppna Systeminställningar"
 
 #: ../src/MultiVNCApp.cpp:245
 msgid ""
@@ -982,8 +1011,8 @@ msgid ""
 "and the receive buffer fill are shown as well."
 msgstr ""
 "Statistikvyn visar mottagna framebuffer-uppdateringar per sekund, den "
-"effektiva (okomprimerade) datahastigheten och svarstiden, samplad ungefär "
-"en gång i sekunden. För multicast-anslutningar visas även förlust- och "
+"effektiva (okomprimerade) datahastigheten och svarstiden, samplad ungefär en "
+"gång i sekunden. För multicast-anslutningar visas även förlust- och "
 "omsändningsfrekvenser samt hur mottagningsbufferten är fylld."
 
 #: ../src/gui/MyFrameMain.cpp:946
@@ -1078,6 +1107,31 @@ msgstr "Tidsgränsen för IP-uppslagning överskreds."
 #: ../src/gui/MyFrameMain.cpp:2656
 msgid "Timeout looking up hostname."
 msgstr "Tidsgränsen för värdnamnsuppslagning överskreds."
+
+#: ../src/gui/keyboardgrab/KeyboardGrabberMac.mm:373
+#, c-format
+msgid ""
+"To intercept keyboard input, this app must be enabled in the Accessibility "
+"list.\n"
+"\n"
+"Click \"Open System Settings\", then switch on \"%s\" under Privacy & "
+"Security > Accessibility.\n"
+"\n"
+"If it is not in the list yet, add it using the + button and select:\n"
+"%s\n"
+"\n"
+"When done, switch keyboard grabbing back on."
+msgstr ""
+"För att fånga tangentbordsinmatning måste den här appen vara aktiverad i "
+"listan Hjälpmedel.\n"
+"\n"
+"Klicka på \"Öppna Systeminställningar\" och slå sedan på \"%s\" under "
+"Integritet och säkerhet > Hjälpmedel.\n"
+"\n"
+"Om den inte finns i listan ännu, lägg till den med +-knappen och välj:\n"
+"%s\n"
+"\n"
+"När du är klar, slå på tangentbordsfångsten igen."
 
 #: ../src/gui/FrameMain.cpp:127
 msgid "Toggle 1:1 view, disabling all scaling."
