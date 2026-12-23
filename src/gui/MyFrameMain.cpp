@@ -2749,6 +2749,12 @@ void MyFrameMain::listbox_bookmarks_context(wxContextMenuEvent &event)
         menu.Append(wxID_DELETE, _("&Delete Bookmark"));
         menu.Bind(wxEVT_MENU, &MyFrameMain::bookmarks_delete, this, wxID_DELETE);
         PopupMenu(&menu);
+    } else if (connections.size() > 0) {
+        // Right-click on empty space: show "Add Bookmark" option
+        wxMenu menu;
+        menu.Append(wxID_ADD, _("&Add Bookmark"));
+        menu.Bind(wxEVT_MENU, &MyFrameMain::bookmarks_add, this, wxID_ADD);
+        PopupMenu(&menu);
     }
 }
 
