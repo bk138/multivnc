@@ -1,4 +1,4 @@
-# MultiVNC 0.12.0 - "In Sync"
+# MultiVNC 0.12.0 - "In Sync" - 2026-12-24
 * Added multi-sync input mode for sending input to several connections at once.
 * Added splitting and tiling of connection tabs to arrange them in a grid layout.
 * Added a tab context menu with disconnect and screenshot entries.
