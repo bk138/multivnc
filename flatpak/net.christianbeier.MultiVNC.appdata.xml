@@ -59,7 +59,7 @@
 
   <releases>
 
-    <release version="0.12.0">
+    <release version="0.12.0" date="2026-12-24">
       <description>
 	<ul>
 	  <li>Added multi-sync input mode for sending input to several connections at once.</li>
