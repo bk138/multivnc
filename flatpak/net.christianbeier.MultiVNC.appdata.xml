@@ -44,6 +44,7 @@
       <li>Several connections with one viewer using tabs.</li>
       <li>Listen mode (Reverse VNC). Via tabs it's possible to listen for and serve multiple incoming connections.</li>
       <li>Record and replay of user input macros.</li>
+      <li>Multi-sync input where input to one connection is replicated to others.</li>
       <li>Under X11, seamless control of the remote side by moving pointer over the (default upper) screen edge.</li>
       <li>Simple, loggable statistics.</li>
     </ul>
